@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "tuning_images": 10,
+  "evaluation_images": 20,
+  "surf_available": false,
+  "bone_mask_mode": "body_proxy (provisional)",
+  "keypoint_detector": "SIFT",
+  "roc_bins": 4096,
+  "bootstrap_iterations": 1000,
+  "weights": {
+    "ridge_weight": 0.3,
+    "canny_weight": 0.1,
+    "keypoint_weight": 0.6
+  },
+  "overall_auc": 0.6743008999266573,
+  "bootstrap_ci_95": [
+    0.6046263744856057,
+    0.7453273011261086
+  ],
+  "youden_threshold": 0.003663003663003663,
+  "youden_tpr": 0.8547615910887401,
+  "youden_fpr": 0.5309910990379882
+}
