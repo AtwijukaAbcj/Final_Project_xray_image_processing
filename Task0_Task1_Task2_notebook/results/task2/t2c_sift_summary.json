@@ -1,0 +1,16 @@
+{
+  "template_keypoints": {
+    "IMG0001970.jpg": 112,
+    "IMG0002370.jpg": 456,
+    "IMG0002582.jpg": 78
+  },
+  "tuning_auc": 0.5,
+  "threshold": 4,
+  "evaluation_auc": 0.6428571428571428,
+  "confusion_matrix": {
+    "tn": 13,
+    "fp": 0,
+    "fn": 5,
+    "tp": 2
+  }
+}
