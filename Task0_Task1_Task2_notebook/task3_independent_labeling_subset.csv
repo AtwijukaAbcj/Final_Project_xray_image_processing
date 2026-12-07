@@ -1,0 +1,6 @@
+image_id,region,hardware,fracture_count,split,seed
+IMG0002355.jpg,hand,0,1,evaluation,42
+IMG0002341.jpg,hip,0,1,evaluation,42
+IMG0002366.jpg,hip,1,1,evaluation,42
+IMG0002320.jpg,leg,0,1,evaluation,42
+IMG0002582.jpg,shoulder,1,1,tuning,42
