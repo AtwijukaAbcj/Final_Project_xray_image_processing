@@ -3,7 +3,7 @@
   "tuning_images": 10,
   "evaluation_images": 20,
   "surf_available": false,
-  "bone_mask_mode": "body_proxy (provisional)",
+  "bone_mask_mode": "hand_labeled",
   "keypoint_detector": "SIFT",
   "roc_bins": 4096,
   "bootstrap_iterations": 1000,
@@ -12,12 +12,12 @@
     "canny_weight": 0.1,
     "keypoint_weight": 0.6
   },
-  "overall_auc": 0.6743008999266573,
+  "overall_auc": 0.5958223452406309,
   "bootstrap_ci_95": [
-    0.6046263744856057,
-    0.7453273011261086
+    0.5144712275886193,
+    0.6869112899641775
   ],
-  "youden_threshold": 0.003663003663003663,
-  "youden_tpr": 0.8547615910887401,
-  "youden_fpr": 0.5309910990379882
+  "youden_threshold": 0.01391941391941392,
+  "youden_tpr": 0.7253575920539853,
+  "youden_fpr": 0.5706442084185529
 }

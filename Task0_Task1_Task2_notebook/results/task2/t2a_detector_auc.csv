@@ -1,4 +1,4 @@
 detector,auc,status
-Harris,0.6530551030697275,available
-SIFT,0.7462994645883408,available
+Harris,0.5862136959959393,available
+SIFT,0.6407101358269625,available
 SURF,,unavailable: SURF requires an OpenCV nonfree-enabled build
