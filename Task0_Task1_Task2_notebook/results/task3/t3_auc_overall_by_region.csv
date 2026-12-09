@@ -1,31 +1,31 @@
 method,scope,image_count,auc,reference_status
-Global Otsu,overall,20,0.8519954387948903,provisional
-Global Otsu,hand,5,0.9149544730044205,provisional
-Global Otsu,hip,4,0.8230207568128988,provisional
-Global Otsu,leg,7,0.9095747762730487,provisional
-Global Otsu,shoulder,4,0.6606900422286538,provisional
-Multi-Otsu,overall,20,0.8519954387948903,provisional
-Multi-Otsu,hand,5,0.9149544730044205,provisional
-Multi-Otsu,hip,4,0.8230207568128988,provisional
-Multi-Otsu,leg,7,0.9095747762730487,provisional
-Multi-Otsu,shoulder,4,0.6606900422286538,provisional
-Adaptive mean,overall,20,0.5331504581742692,provisional
-Adaptive mean,hand,5,0.6415963362858158,provisional
-Adaptive mean,hip,4,0.5076383467506776,provisional
-Adaptive mean,leg,7,0.5512002510167511,provisional
-Adaptive mean,shoulder,4,0.5068607646055359,provisional
-Adaptive Gaussian,overall,20,0.508782334257595,provisional
-Adaptive Gaussian,hand,5,0.571499178121361,provisional
-Adaptive Gaussian,hip,4,0.49650138079442874,provisional
-Adaptive Gaussian,leg,7,0.5217615280858516,provisional
-Adaptive Gaussian,shoulder,4,0.47751907148317185,provisional
-Intensity GMM,overall,20,0.8579804776920855,provisional
-Intensity GMM,hand,5,0.9313106756619319,provisional
-Intensity GMM,hip,4,0.8228305909126513,provisional
-Intensity GMM,leg,7,0.9105154478572535,provisional
-Intensity GMM,shoulder,4,0.6653787955958771,provisional
-GrabCut,overall,20,0.8801736550334168,provisional
-GrabCut,hand,5,0.9665190996212236,provisional
-GrabCut,hip,4,0.8546808632220642,provisional
-GrabCut,leg,7,0.935192533657783,provisional
-GrabCut,shoulder,4,0.6748444891966858,provisional
+Global Otsu,overall,20,0.8519954387948903,hand-labeled
+Global Otsu,hand,5,0.9149544730044205,hand-labeled
+Global Otsu,hip,4,0.8230207568128988,hand-labeled
+Global Otsu,leg,7,0.9095747762730487,hand-labeled
+Global Otsu,shoulder,4,0.6606900422286538,hand-labeled
+Multi-Otsu,overall,20,0.8519954387948903,hand-labeled
+Multi-Otsu,hand,5,0.9149544730044205,hand-labeled
+Multi-Otsu,hip,4,0.8230207568128988,hand-labeled
+Multi-Otsu,leg,7,0.9095747762730487,hand-labeled
+Multi-Otsu,shoulder,4,0.6606900422286538,hand-labeled
+Adaptive mean,overall,20,0.5331504581742692,hand-labeled
+Adaptive mean,hand,5,0.6415963362858158,hand-labeled
+Adaptive mean,hip,4,0.5076383467506776,hand-labeled
+Adaptive mean,leg,7,0.5512002510167511,hand-labeled
+Adaptive mean,shoulder,4,0.5068607646055359,hand-labeled
+Adaptive Gaussian,overall,20,0.508782334257595,hand-labeled
+Adaptive Gaussian,hand,5,0.571499178121361,hand-labeled
+Adaptive Gaussian,hip,4,0.49650138079442874,hand-labeled
+Adaptive Gaussian,leg,7,0.5217615280858516,hand-labeled
+Adaptive Gaussian,shoulder,4,0.47751907148317185,hand-labeled
+Intensity GMM,overall,20,0.8579804776920855,hand-labeled
+Intensity GMM,hand,5,0.9313106756619319,hand-labeled
+Intensity GMM,hip,4,0.8228305909126513,hand-labeled
+Intensity GMM,leg,7,0.9105154478572535,hand-labeled
+Intensity GMM,shoulder,4,0.6653787955958771,hand-labeled
+GrabCut,overall,20,0.8801736550334168,hand-labeled
+GrabCut,hand,5,0.9665190996212236,hand-labeled
+GrabCut,hip,4,0.8546808632220642,hand-labeled
+GrabCut,leg,7,0.935192533657783,hand-labeled
+GrabCut,shoulder,4,0.6748444891966858,hand-labeled
