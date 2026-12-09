@@ -19,8 +19,8 @@ Adaptive Gaussian,hand,5,0.571499178121361,provisional
 Adaptive Gaussian,hip,4,0.49650138079442874,provisional
 Adaptive Gaussian,leg,7,0.5217615280858516,provisional
 Adaptive Gaussian,shoulder,4,0.47751907148317185,provisional
-Intensity GMM,overall,20,0.8579845708458288,provisional
-Intensity GMM,hand,5,0.9313033629483342,provisional
-Intensity GMM,hip,4,0.8228313847658595,provisional
-Intensity GMM,leg,7,0.9105149580570551,provisional
-Intensity GMM,shoulder,4,0.6653846007842253,provisional
+Intensity GMM,overall,20,0.8579804776920855,provisional
+Intensity GMM,hand,5,0.9313106756619319,provisional
+Intensity GMM,hip,4,0.8228305909126513,provisional
+Intensity GMM,leg,7,0.9105154478572535,provisional
+Intensity GMM,shoulder,4,0.6653787955958771,provisional
