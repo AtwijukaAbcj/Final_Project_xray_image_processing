@@ -5,13 +5,13 @@
   "min_intensity": 220,
   "line_weight": 0.25,
   "component_scale": 0.03553766486814485,
-  "line_scale": 0.1669921875,
-  "tuning_auc": 0.7619047619047619,
+  "line_scale": 0.154324685982552,
+  "tuning_auc": 0.8095238095238095,
   "evaluation_auc": 0.6923076923076922,
-  "threshold": 0.33464747915213394,
+  "threshold": 0.3764466448321713,
   "confusion_matrix": {
-    "tn": 1,
-    "fp": 12,
+    "tn": 2,
+    "fp": 11,
     "fn": 1,
     "tp": 6
   }
