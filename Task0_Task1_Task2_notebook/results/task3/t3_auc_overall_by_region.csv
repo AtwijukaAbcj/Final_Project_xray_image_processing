@@ -24,3 +24,8 @@ Intensity GMM,hand,5,0.9313106756619319,provisional
 Intensity GMM,hip,4,0.8228305909126513,provisional
 Intensity GMM,leg,7,0.9105154478572535,provisional
 Intensity GMM,shoulder,4,0.6653787955958771,provisional
+GrabCut,overall,20,0.8801736550334168,provisional
+GrabCut,hand,5,0.9665190996212236,provisional
+GrabCut,hip,4,0.8546808632220642,provisional
+GrabCut,leg,7,0.935192533657783,provisional
+GrabCut,shoulder,4,0.6748444891966858,provisional
