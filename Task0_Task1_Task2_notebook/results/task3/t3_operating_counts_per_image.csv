@@ -1,0 +1,241 @@
+method,stage,image_index,image_id,region,operating_cutoff,true_positive,false_negative,true_negative,false_positive,reference_status
+Global Otsu,before_cleanup,0,IMG0000206.jpg,hand,110.0,427947,219049,5848347,140177,hand-labeled
+Global Otsu,after_cleanup,0,IMG0000206.jpg,hand,110.0,446240,200756,5851806,136718,hand-labeled
+Global Otsu,before_cleanup,1,IMG0002355.jpg,hand,114.0,417745,274142,5574528,369105,hand-labeled
+Global Otsu,after_cleanup,1,IMG0002355.jpg,hand,114.0,428175,263712,5580533,363100,hand-labeled
+Global Otsu,before_cleanup,2,IMG0002365.jpg,hand,106.0,396186,145896,5973833,119605,hand-labeled
+Global Otsu,after_cleanup,2,IMG0002365.jpg,hand,106.0,417489,124593,5974072,119366,hand-labeled
+Global Otsu,before_cleanup,3,IMG0002602.jpg,hand,110.0,9018,12753,136342,11229,hand-labeled
+Global Otsu,after_cleanup,3,IMG0002602.jpg,hand,110.0,8935,12836,136474,11097,hand-labeled
+Global Otsu,before_cleanup,4,IMG0002611.jpg,hand,93.0,15347,5862,133710,14423,hand-labeled
+Global Otsu,after_cleanup,4,IMG0002611.jpg,hand,93.0,16044,5165,133649,14484,hand-labeled
+Global Otsu,before_cleanup,5,IMG0002340.jpg,hip,98.0,2005640,992895,2808655,828330,hand-labeled
+Global Otsu,after_cleanup,5,IMG0002340.jpg,hip,98.0,2017202,981333,2808269,828716,hand-labeled
+Global Otsu,before_cleanup,6,IMG0002341.jpg,hip,111.0,1909593,1114265,2480588,1131074,hand-labeled
+Global Otsu,after_cleanup,6,IMG0002341.jpg,hip,111.0,1944435,1079423,2468282,1143380,hand-labeled
+Global Otsu,before_cleanup,7,IMG0002366.jpg,hip,96.0,1627736,617767,4083999,306018,hand-labeled
+Global Otsu,after_cleanup,7,IMG0002366.jpg,hip,96.0,1650754,594749,4080904,309113,hand-labeled
+Global Otsu,before_cleanup,8,IMG0002367.jpg,hip,99.0,1412260,233927,3512134,1477199,hand-labeled
+Global Otsu,after_cleanup,8,IMG0002367.jpg,hip,99.0,1437539,208648,3502948,1486385,hand-labeled
+Global Otsu,before_cleanup,9,IMG0000151.jpg,leg,106.0,719837,485104,5299350,131229,hand-labeled
+Global Otsu,after_cleanup,9,IMG0000151.jpg,leg,106.0,740221,464720,5304564,126015,hand-labeled
+Global Otsu,before_cleanup,10,IMG0002308.jpg,leg,84.0,828568,218265,5322909,265778,hand-labeled
+Global Otsu,after_cleanup,10,IMG0002308.jpg,leg,84.0,860192,186641,5327760,260927,hand-labeled
+Global Otsu,before_cleanup,11,IMG0002320.jpg,leg,103.0,633208,188384,5550405,263523,hand-labeled
+Global Otsu,after_cleanup,11,IMG0002320.jpg,leg,103.0,658029,163563,5555180,258748,hand-labeled
+Global Otsu,before_cleanup,12,IMG0002321.jpg,leg,99.0,598978,188764,5415240,432538,hand-labeled
+Global Otsu,after_cleanup,12,IMG0002321.jpg,leg,99.0,622040,165702,5410405,437373,hand-labeled
+Global Otsu,before_cleanup,13,IMG0002322.jpg,leg,74.0,702831,158225,5573374,201090,hand-labeled
+Global Otsu,after_cleanup,13,IMG0002322.jpg,leg,74.0,705597,155459,5576903,197561,hand-labeled
+Global Otsu,before_cleanup,14,IMG0002343.jpg,leg,100.0,627768,361633,5296353,349766,hand-labeled
+Global Otsu,after_cleanup,14,IMG0002343.jpg,leg,100.0,638222,351179,5301641,344478,hand-labeled
+Global Otsu,before_cleanup,15,IMG0002369.jpg,leg,102.0,577759,225007,3876271,1956483,hand-labeled
+Global Otsu,after_cleanup,15,IMG0002369.jpg,leg,102.0,605989,196777,3866589,1966165,hand-labeled
+Global Otsu,before_cleanup,16,IMG0000190.jpg,shoulder,121.0,231832,282633,3758797,2362258,hand-labeled
+Global Otsu,after_cleanup,16,IMG0000190.jpg,shoulder,121.0,230867,283598,3770676,2350379,hand-labeled
+Global Otsu,before_cleanup,17,IMG0002304.jpg,shoulder,100.0,572081,79889,3725424,2258126,hand-labeled
+Global Otsu,after_cleanup,17,IMG0002304.jpg,shoulder,100.0,572774,79196,3730236,2253314,hand-labeled
+Global Otsu,before_cleanup,18,IMG0002324.jpg,shoulder,116.0,428420,431858,3748650,2026592,hand-labeled
+Global Otsu,after_cleanup,18,IMG0002324.jpg,shoulder,116.0,442577,417701,3711162,2064080,hand-labeled
+Global Otsu,before_cleanup,19,IMG0002385.jpg,shoulder,112.0,10474,11378,91207,56283,hand-labeled
+Global Otsu,after_cleanup,19,IMG0002385.jpg,shoulder,112.0,10539,11313,91223,56267,hand-labeled
+Multi-Otsu,before_cleanup,0,IMG0000206.jpg,hand,164.0,201232,445764,5887207,101317,hand-labeled
+Multi-Otsu,after_cleanup,0,IMG0000206.jpg,hand,164.0,194295,452701,5894174,94350,hand-labeled
+Multi-Otsu,before_cleanup,1,IMG0002355.jpg,hand,165.0,236008,455879,5676196,267437,hand-labeled
+Multi-Otsu,after_cleanup,1,IMG0002355.jpg,hand,165.0,227962,463925,5683389,260244,hand-labeled
+Multi-Otsu,before_cleanup,2,IMG0002365.jpg,hand,158.0,247329,294753,6051048,42390,hand-labeled
+Multi-Otsu,after_cleanup,2,IMG0002365.jpg,hand,158.0,248284,293798,6051828,41610,hand-labeled
+Multi-Otsu,before_cleanup,3,IMG0002602.jpg,hand,157.0,4369,17402,140086,7485,hand-labeled
+Multi-Otsu,after_cleanup,3,IMG0002602.jpg,hand,157.0,4508,17263,140097,7474,hand-labeled
+Multi-Otsu,before_cleanup,4,IMG0002611.jpg,hand,140.0,7275,13934,145690,2443,hand-labeled
+Multi-Otsu,after_cleanup,4,IMG0002611.jpg,hand,140.0,6557,14652,145913,2220,hand-labeled
+Multi-Otsu,before_cleanup,5,IMG0002340.jpg,hip,135.0,1130337,1868198,3277395,359590,hand-labeled
+Multi-Otsu,after_cleanup,5,IMG0002340.jpg,hip,135.0,1131280,1867255,3277183,359802,hand-labeled
+Multi-Otsu,before_cleanup,6,IMG0002341.jpg,hip,151.0,1071584,1952274,3182288,429374,hand-labeled
+Multi-Otsu,after_cleanup,6,IMG0002341.jpg,hip,151.0,996638,2027220,3194586,417076,hand-labeled
+Multi-Otsu,before_cleanup,7,IMG0002366.jpg,hip,130.0,1159829,1085674,4286727,103290,hand-labeled
+Multi-Otsu,after_cleanup,7,IMG0002366.jpg,hip,130.0,1163634,1081869,4289729,100288,hand-labeled
+Multi-Otsu,before_cleanup,8,IMG0002367.jpg,hip,165.0,807197,838990,4597627,391706,hand-labeled
+Multi-Otsu,after_cleanup,8,IMG0002367.jpg,hip,165.0,789146,857041,4602446,386887,hand-labeled
+Multi-Otsu,before_cleanup,9,IMG0000151.jpg,leg,157.0,374866,830075,5363718,66861,hand-labeled
+Multi-Otsu,after_cleanup,9,IMG0000151.jpg,leg,157.0,355125,849816,5370901,59678,hand-labeled
+Multi-Otsu,before_cleanup,10,IMG0002308.jpg,leg,137.0,463057,583776,5513458,75229,hand-labeled
+Multi-Otsu,after_cleanup,10,IMG0002308.jpg,leg,137.0,432903,613930,5520673,68014,hand-labeled
+Multi-Otsu,before_cleanup,11,IMG0002320.jpg,leg,155.0,327377,494215,5720586,93342,hand-labeled
+Multi-Otsu,after_cleanup,11,IMG0002320.jpg,leg,155.0,330986,490606,5728844,85084,hand-labeled
+Multi-Otsu,before_cleanup,12,IMG0002321.jpg,leg,153.0,331143,456599,5688223,159555,hand-labeled
+Multi-Otsu,after_cleanup,12,IMG0002321.jpg,leg,153.0,325650,462092,5691602,156176,hand-labeled
+Multi-Otsu,before_cleanup,13,IMG0002322.jpg,leg,125.0,441219,419837,5711757,62707,hand-labeled
+Multi-Otsu,after_cleanup,13,IMG0002322.jpg,leg,125.0,446370,414686,5712154,62310,hand-labeled
+Multi-Otsu,before_cleanup,14,IMG0002343.jpg,leg,154.0,386160,603241,5600136,45983,hand-labeled
+Multi-Otsu,after_cleanup,14,IMG0002343.jpg,leg,154.0,369559,619842,5603705,42414,hand-labeled
+Multi-Otsu,before_cleanup,15,IMG0002369.jpg,leg,164.0,336005,466761,5380613,452141,hand-labeled
+Multi-Otsu,after_cleanup,15,IMG0002369.jpg,leg,164.0,320796,481970,5391269,441485,hand-labeled
+Multi-Otsu,before_cleanup,16,IMG0000190.jpg,shoulder,163.0,95817,418648,4485437,1635618,hand-labeled
+Multi-Otsu,after_cleanup,16,IMG0000190.jpg,shoulder,163.0,86961,427504,4725655,1395400,hand-labeled
+Multi-Otsu,before_cleanup,17,IMG0002304.jpg,shoulder,145.0,384246,267724,4308700,1674850,hand-labeled
+Multi-Otsu,after_cleanup,17,IMG0002304.jpg,shoulder,145.0,384631,267339,4307796,1675754,hand-labeled
+Multi-Otsu,before_cleanup,18,IMG0002324.jpg,shoulder,160.0,244010,616268,4431848,1343394,hand-labeled
+Multi-Otsu,after_cleanup,18,IMG0002324.jpg,shoulder,160.0,247778,612500,4424885,1350357,hand-labeled
+Multi-Otsu,before_cleanup,19,IMG0002385.jpg,shoulder,140.0,4796,17056,103987,43503,hand-labeled
+Multi-Otsu,after_cleanup,19,IMG0002385.jpg,shoulder,140.0,4717,17135,104036,43454,hand-labeled
+Adaptive mean,before_cleanup,0,IMG0000206.jpg,hand,5.0,422251,224745,5600448,388076,hand-labeled
+Adaptive mean,after_cleanup,0,IMG0000206.jpg,hand,5.0,431780,215216,5607963,380561,hand-labeled
+Adaptive mean,before_cleanup,1,IMG0002355.jpg,hand,5.0,428951,262936,5338274,605359,hand-labeled
+Adaptive mean,after_cleanup,1,IMG0002355.jpg,hand,5.0,436077,255810,5344044,599589,hand-labeled
+Adaptive mean,before_cleanup,2,IMG0002365.jpg,hand,5.0,278041,264041,5729527,363911,hand-labeled
+Adaptive mean,after_cleanup,2,IMG0002365.jpg,hand,5.0,286350,255732,5745264,348174,hand-labeled
+Adaptive mean,before_cleanup,3,IMG0002602.jpg,hand,5.0,11579,10192,130944,16627,hand-labeled
+Adaptive mean,after_cleanup,3,IMG0002602.jpg,hand,5.0,11779,9992,131280,16291,hand-labeled
+Adaptive mean,before_cleanup,4,IMG0002611.jpg,hand,5.0,9816,11393,128619,19514,hand-labeled
+Adaptive mean,after_cleanup,4,IMG0002611.jpg,hand,5.0,9852,11357,130276,17857,hand-labeled
+Adaptive mean,before_cleanup,5,IMG0002340.jpg,hip,5.0,1214934,1783601,2772199,864786,hand-labeled
+Adaptive mean,after_cleanup,5,IMG0002340.jpg,hip,5.0,1213607,1784928,2813140,823845,hand-labeled
+Adaptive mean,before_cleanup,6,IMG0002341.jpg,hip,5.0,1353923,1669935,2409262,1202400,hand-labeled
+Adaptive mean,after_cleanup,6,IMG0002341.jpg,hip,5.0,1290718,1733140,2423587,1188075,hand-labeled
+Adaptive mean,before_cleanup,7,IMG0002366.jpg,hip,5.0,969789,1275714,3734615,655402,hand-labeled
+Adaptive mean,after_cleanup,7,IMG0002366.jpg,hip,5.0,949731,1295772,3780993,609024,hand-labeled
+Adaptive mean,before_cleanup,8,IMG0002367.jpg,hip,5.0,774653,871534,3925943,1063390,hand-labeled
+Adaptive mean,after_cleanup,8,IMG0002367.jpg,hip,5.0,756684,889503,3932935,1056398,hand-labeled
+Adaptive mean,before_cleanup,9,IMG0000151.jpg,leg,5.0,592432,612509,5005706,424873,hand-labeled
+Adaptive mean,after_cleanup,9,IMG0000151.jpg,leg,5.0,588520,616421,5017192,413387,hand-labeled
+Adaptive mean,before_cleanup,10,IMG0002308.jpg,leg,5.0,524145,522688,5178062,410625,hand-labeled
+Adaptive mean,after_cleanup,10,IMG0002308.jpg,leg,5.0,490048,556785,5191512,397175,hand-labeled
+Adaptive mean,before_cleanup,11,IMG0002320.jpg,leg,5.0,431358,390234,5317738,496190,hand-labeled
+Adaptive mean,after_cleanup,11,IMG0002320.jpg,leg,5.0,437558,384034,5323436,490492,hand-labeled
+Adaptive mean,before_cleanup,12,IMG0002321.jpg,leg,5.0,381027,406715,5284367,563411,hand-labeled
+Adaptive mean,after_cleanup,12,IMG0002321.jpg,leg,5.0,379473,408269,5296153,551625,hand-labeled
+Adaptive mean,before_cleanup,13,IMG0002322.jpg,leg,5.0,440774,420282,5584729,189735,hand-labeled
+Adaptive mean,after_cleanup,13,IMG0002322.jpg,leg,5.0,451219,409837,5587808,186656,hand-labeled
+Adaptive mean,before_cleanup,14,IMG0002343.jpg,leg,5.0,492604,496797,4944731,701388,hand-labeled
+Adaptive mean,after_cleanup,14,IMG0002343.jpg,leg,5.0,470430,518971,4968397,677722,hand-labeled
+Adaptive mean,before_cleanup,15,IMG0002369.jpg,leg,5.0,408433,394333,4336569,1496185,hand-labeled
+Adaptive mean,after_cleanup,15,IMG0002369.jpg,leg,5.0,401775,400991,4340419,1492335,hand-labeled
+Adaptive mean,before_cleanup,16,IMG0000190.jpg,shoulder,5.0,218999,295466,4043737,2077318,hand-labeled
+Adaptive mean,after_cleanup,16,IMG0000190.jpg,shoulder,5.0,216367,298098,4370711,1750344,hand-labeled
+Adaptive mean,before_cleanup,17,IMG0002304.jpg,shoulder,5.0,282609,369361,4746833,1236717,hand-labeled
+Adaptive mean,after_cleanup,17,IMG0002304.jpg,shoulder,5.0,280932,371038,4798266,1185284,hand-labeled
+Adaptive mean,before_cleanup,18,IMG0002324.jpg,shoulder,5.0,379584,480694,4197382,1577860,hand-labeled
+Adaptive mean,after_cleanup,18,IMG0002324.jpg,shoulder,5.0,397655,462623,4181165,1594077,hand-labeled
+Adaptive mean,before_cleanup,19,IMG0002385.jpg,shoulder,5.0,8641,13211,106358,41132,hand-labeled
+Adaptive mean,after_cleanup,19,IMG0002385.jpg,shoulder,5.0,8662,13190,107296,40194,hand-labeled
+Adaptive Gaussian,before_cleanup,0,IMG0000206.jpg,hand,5.0,336638,310358,5733092,255432,hand-labeled
+Adaptive Gaussian,after_cleanup,0,IMG0000206.jpg,hand,5.0,353361,293635,5753130,235394,hand-labeled
+Adaptive Gaussian,before_cleanup,1,IMG0002355.jpg,hand,5.0,357342,334545,5621065,322568,hand-labeled
+Adaptive Gaussian,after_cleanup,1,IMG0002355.jpg,hand,5.0,365549,326338,5665316,278317,hand-labeled
+Adaptive Gaussian,before_cleanup,2,IMG0002365.jpg,hand,5.0,251324,290758,5902661,190777,hand-labeled
+Adaptive Gaussian,after_cleanup,2,IMG0002365.jpg,hand,5.0,261229,280853,5930166,163272,hand-labeled
+Adaptive Gaussian,before_cleanup,3,IMG0002602.jpg,hand,5.0,8671,13100,138328,9243,hand-labeled
+Adaptive Gaussian,after_cleanup,3,IMG0002602.jpg,hand,5.0,9180,12591,139034,8537,hand-labeled
+Adaptive Gaussian,before_cleanup,4,IMG0002611.jpg,hand,5.0,7954,13255,137060,11073,hand-labeled
+Adaptive Gaussian,after_cleanup,4,IMG0002611.jpg,hand,5.0,7623,13586,138927,9206,hand-labeled
+Adaptive Gaussian,before_cleanup,5,IMG0002340.jpg,hip,5.0,998324,2000211,3094307,542678,hand-labeled
+Adaptive Gaussian,after_cleanup,5,IMG0002340.jpg,hip,5.0,975709,2022826,3168347,468638,hand-labeled
+Adaptive Gaussian,before_cleanup,6,IMG0002341.jpg,hip,5.0,1278472,1745386,2611875,999787,hand-labeled
+Adaptive Gaussian,after_cleanup,6,IMG0002341.jpg,hip,5.0,1159653,1864205,2672405,939257,hand-labeled
+Adaptive Gaussian,before_cleanup,7,IMG0002366.jpg,hip,5.0,879773,1365730,4027716,362301,hand-labeled
+Adaptive Gaussian,after_cleanup,7,IMG0002366.jpg,hip,5.0,830310,1415193,4088787,301230,hand-labeled
+Adaptive Gaussian,before_cleanup,8,IMG0002367.jpg,hip,5.0,730334,915853,4216426,772907,hand-labeled
+Adaptive Gaussian,after_cleanup,8,IMG0002367.jpg,hip,5.0,690435,955752,4274113,715220,hand-labeled
+Adaptive Gaussian,before_cleanup,9,IMG0000151.jpg,leg,5.0,528280,676661,5152762,277817,hand-labeled
+Adaptive Gaussian,after_cleanup,9,IMG0000151.jpg,leg,5.0,511562,693379,5180911,249668,hand-labeled
+Adaptive Gaussian,before_cleanup,10,IMG0002308.jpg,leg,5.0,470995,575838,5255536,333151,hand-labeled
+Adaptive Gaussian,after_cleanup,10,IMG0002308.jpg,leg,5.0,407743,639090,5279621,309066,hand-labeled
+Adaptive Gaussian,before_cleanup,11,IMG0002320.jpg,leg,5.0,375384,446208,5509554,304374,hand-labeled
+Adaptive Gaussian,after_cleanup,11,IMG0002320.jpg,leg,5.0,379198,442394,5539810,274118,hand-labeled
+Adaptive Gaussian,before_cleanup,12,IMG0002321.jpg,leg,5.0,339956,447786,5468858,378920,hand-labeled
+Adaptive Gaussian,after_cleanup,12,IMG0002321.jpg,leg,5.0,323337,464405,5501592,346186,hand-labeled
+Adaptive Gaussian,before_cleanup,13,IMG0002322.jpg,leg,5.0,349384,511672,5615081,159383,hand-labeled
+Adaptive Gaussian,after_cleanup,13,IMG0002322.jpg,leg,5.0,359073,501983,5625456,149008,hand-labeled
+Adaptive Gaussian,before_cleanup,14,IMG0002343.jpg,leg,5.0,478174,511227,5188494,457625,hand-labeled
+Adaptive Gaussian,after_cleanup,14,IMG0002343.jpg,leg,5.0,437928,551473,5236295,409824,hand-labeled
+Adaptive Gaussian,before_cleanup,15,IMG0002369.jpg,leg,5.0,403353,399413,4722586,1110168,hand-labeled
+Adaptive Gaussian,after_cleanup,15,IMG0002369.jpg,leg,5.0,385815,416951,4787572,1045182,hand-labeled
+Adaptive Gaussian,before_cleanup,16,IMG0000190.jpg,shoulder,5.0,184680,329785,4324321,1796734,hand-labeled
+Adaptive Gaussian,after_cleanup,16,IMG0000190.jpg,shoulder,5.0,175399,339066,4764782,1356273,hand-labeled
+Adaptive Gaussian,before_cleanup,17,IMG0002304.jpg,shoulder,5.0,227818,424152,5122721,860829,hand-labeled
+Adaptive Gaussian,after_cleanup,17,IMG0002304.jpg,shoulder,5.0,227239,424731,5215112,768438,hand-labeled
+Adaptive Gaussian,before_cleanup,18,IMG0002324.jpg,shoulder,5.0,344952,515326,4487226,1288016,hand-labeled
+Adaptive Gaussian,after_cleanup,18,IMG0002324.jpg,shoulder,5.0,367931,492347,4487290,1287952,hand-labeled
+Adaptive Gaussian,before_cleanup,19,IMG0002385.jpg,shoulder,5.0,6501,15351,123379,24111,hand-labeled
+Adaptive Gaussian,after_cleanup,19,IMG0002385.jpg,shoulder,5.0,6495,15357,125194,22296,hand-labeled
+Intensity GMM,before_cleanup,0,IMG0000206.jpg,hand,0.5,306092,340904,5878054,110470,hand-labeled
+Intensity GMM,after_cleanup,0,IMG0000206.jpg,hand,0.5,311123,335873,5883989,104535,hand-labeled
+Intensity GMM,before_cleanup,1,IMG0002355.jpg,hand,0.5,485904,205983,5519270,424363,hand-labeled
+Intensity GMM,after_cleanup,1,IMG0002355.jpg,hand,0.5,499261,192626,5526737,416896,hand-labeled
+Intensity GMM,before_cleanup,2,IMG0002365.jpg,hand,0.5,332178,209904,6012348,81090,hand-labeled
+Intensity GMM,after_cleanup,2,IMG0002365.jpg,hand,0.5,348600,193482,6012964,80474,hand-labeled
+Intensity GMM,before_cleanup,3,IMG0002602.jpg,hand,0.5,3009,18762,140513,7058,hand-labeled
+Intensity GMM,after_cleanup,3,IMG0002602.jpg,hand,0.5,2748,19023,140571,7000,hand-labeled
+Intensity GMM,before_cleanup,4,IMG0002611.jpg,hand,0.5,5659,15550,146476,1657,hand-labeled
+Intensity GMM,after_cleanup,4,IMG0002611.jpg,hand,0.5,4694,16515,146617,1516,hand-labeled
+Intensity GMM,before_cleanup,5,IMG0002340.jpg,hip,0.5,1130337,1868198,3277395,359590,hand-labeled
+Intensity GMM,after_cleanup,5,IMG0002340.jpg,hip,0.5,1131280,1867255,3277183,359802,hand-labeled
+Intensity GMM,before_cleanup,6,IMG0002341.jpg,hip,0.5,948403,2075455,3275304,336358,hand-labeled
+Intensity GMM,after_cleanup,6,IMG0002341.jpg,hip,0.5,866528,2157330,3291075,320587,hand-labeled
+Intensity GMM,before_cleanup,7,IMG0002366.jpg,hip,0.5,1579477,666026,4123256,266761,hand-labeled
+Intensity GMM,after_cleanup,7,IMG0002366.jpg,hip,0.5,1598476,647027,4123516,266501,hand-labeled
+Intensity GMM,before_cleanup,8,IMG0002367.jpg,hip,0.5,699908,946279,4726403,262930,hand-labeled
+Intensity GMM,after_cleanup,8,IMG0002367.jpg,hip,0.5,680898,965289,4733626,255707,hand-labeled
+Intensity GMM,before_cleanup,9,IMG0000151.jpg,leg,0.5,537231,667710,5334874,95705,hand-labeled
+Intensity GMM,after_cleanup,9,IMG0000151.jpg,leg,0.5,532877,672064,5339940,90639,hand-labeled
+Intensity GMM,before_cleanup,10,IMG0002308.jpg,leg,0.5,508212,538621,5506072,82615,hand-labeled
+Intensity GMM,after_cleanup,10,IMG0002308.jpg,leg,0.5,486685,560148,5513224,75463,hand-labeled
+Intensity GMM,before_cleanup,11,IMG0002320.jpg,leg,0.5,383731,437861,5695484,118444,hand-labeled
+Intensity GMM,after_cleanup,11,IMG0002320.jpg,leg,0.5,389103,432489,5699563,114365,hand-labeled
+Intensity GMM,before_cleanup,12,IMG0002321.jpg,leg,0.5,672028,115714,5295892,551886,hand-labeled
+Intensity GMM,after_cleanup,12,IMG0002321.jpg,leg,0.5,693576,94166,5297378,550400,hand-labeled
+Intensity GMM,before_cleanup,13,IMG0002322.jpg,leg,0.5,484557,376499,5704817,69647,hand-labeled
+Intensity GMM,after_cleanup,13,IMG0002322.jpg,leg,0.5,487062,373994,5705362,69102,hand-labeled
+Intensity GMM,before_cleanup,14,IMG0002343.jpg,leg,0.5,396951,592450,5596096,50023,hand-labeled
+Intensity GMM,after_cleanup,14,IMG0002343.jpg,leg,0.5,380057,609344,5599660,46459,hand-labeled
+Intensity GMM,before_cleanup,15,IMG0002369.jpg,leg,0.5,245441,557325,5654953,177801,hand-labeled
+Intensity GMM,after_cleanup,15,IMG0002369.jpg,leg,0.5,230585,572181,5663295,169459,hand-labeled
+Intensity GMM,before_cleanup,16,IMG0000190.jpg,shoulder,0.5,89068,425397,4541247,1579808,hand-labeled
+Intensity GMM,after_cleanup,16,IMG0000190.jpg,shoulder,0.5,80117,434348,4791938,1329117,hand-labeled
+Intensity GMM,before_cleanup,17,IMG0002304.jpg,shoulder,0.5,394510,257460,4283598,1699952,hand-labeled
+Intensity GMM,after_cleanup,17,IMG0002304.jpg,shoulder,0.5,395723,256247,4281366,1702184,hand-labeled
+Intensity GMM,before_cleanup,18,IMG0002324.jpg,shoulder,0.5,305442,554836,4151652,1623590,hand-labeled
+Intensity GMM,after_cleanup,18,IMG0002324.jpg,shoulder,0.5,316570,543708,4130869,1644373,hand-labeled
+Intensity GMM,before_cleanup,19,IMG0002385.jpg,shoulder,0.5,6275,15577,99422,48068,hand-labeled
+Intensity GMM,after_cleanup,19,IMG0002385.jpg,shoulder,0.5,6266,15586,99522,47968,hand-labeled
+GrabCut,before_cleanup,0,IMG0000206.jpg,hand,0.0,475544,171452,5859090,129434,hand-labeled
+GrabCut,after_cleanup,0,IMG0000206.jpg,hand,0.0,484682,162314,5857241,131283,hand-labeled
+GrabCut,before_cleanup,1,IMG0002355.jpg,hand,0.0,431372,260515,5576436,367197,hand-labeled
+GrabCut,after_cleanup,1,IMG0002355.jpg,hand,0.0,440873,251014,5575145,368488,hand-labeled
+GrabCut,before_cleanup,2,IMG0002365.jpg,hand,0.0,420226,121856,5947138,146300,hand-labeled
+GrabCut,after_cleanup,2,IMG0002365.jpg,hand,0.0,433356,108726,5946982,146456,hand-labeled
+GrabCut,before_cleanup,3,IMG0002602.jpg,hand,0.0,6959,14812,139409,8162,hand-labeled
+GrabCut,after_cleanup,3,IMG0002602.jpg,hand,0.0,6930,14841,139455,8116,hand-labeled
+GrabCut,before_cleanup,4,IMG0002611.jpg,hand,0.0,14550,6659,142102,6031,hand-labeled
+GrabCut,after_cleanup,4,IMG0002611.jpg,hand,0.0,14761,6448,142103,6030,hand-labeled
+GrabCut,before_cleanup,5,IMG0002340.jpg,hip,0.0,2258995,739540,2845239,791746,hand-labeled
+GrabCut,after_cleanup,5,IMG0002340.jpg,hip,0.0,2261935,736600,2844230,792755,hand-labeled
+GrabCut,before_cleanup,6,IMG0002341.jpg,hip,0.0,1991809,1032049,2653927,957735,hand-labeled
+GrabCut,after_cleanup,6,IMG0002341.jpg,hip,0.0,2013391,1010467,2648585,963077,hand-labeled
+GrabCut,before_cleanup,7,IMG0002366.jpg,hip,0.0,1759453,486050,4110013,280004,hand-labeled
+GrabCut,after_cleanup,7,IMG0002366.jpg,hip,0.0,1762717,482786,4109717,280300,hand-labeled
+GrabCut,before_cleanup,8,IMG0002367.jpg,hip,0.0,1448838,197349,3624539,1364794,hand-labeled
+GrabCut,after_cleanup,8,IMG0002367.jpg,hip,0.0,1471083,175104,3618698,1370635,hand-labeled
+GrabCut,before_cleanup,9,IMG0000151.jpg,leg,0.0,690697,514244,5301181,129398,hand-labeled
+GrabCut,after_cleanup,9,IMG0000151.jpg,leg,0.0,701801,503140,5299355,131224,hand-labeled
+GrabCut,before_cleanup,10,IMG0002308.jpg,leg,0.0,885301,161532,5383211,205476,hand-labeled
+GrabCut,after_cleanup,10,IMG0002308.jpg,leg,0.0,890780,156053,5379696,208991,hand-labeled
+GrabCut,before_cleanup,11,IMG0002320.jpg,leg,0.0,634652,186940,5626708,187220,hand-labeled
+GrabCut,after_cleanup,11,IMG0002320.jpg,leg,0.0,645225,176367,5626188,187740,hand-labeled
+GrabCut,before_cleanup,12,IMG0002321.jpg,leg,0.0,600634,187108,5529050,318728,hand-labeled
+GrabCut,after_cleanup,12,IMG0002321.jpg,leg,0.0,613499,174243,5528632,319146,hand-labeled
+GrabCut,before_cleanup,13,IMG0002322.jpg,leg,0.0,770244,90812,5492768,281696,hand-labeled
+GrabCut,after_cleanup,13,IMG0002322.jpg,leg,0.0,771270,89786,5492666,281798,hand-labeled
+GrabCut,before_cleanup,14,IMG0002343.jpg,leg,0.0,671767,317634,5305044,341075,hand-labeled
+GrabCut,after_cleanup,14,IMG0002343.jpg,leg,0.0,695472,293929,5303956,342163,hand-labeled
+GrabCut,before_cleanup,15,IMG0002369.jpg,leg,0.0,558817,243949,4025631,1807123,hand-labeled
+GrabCut,after_cleanup,15,IMG0002369.jpg,leg,0.0,573472,229294,4020625,1812129,hand-labeled
+GrabCut,before_cleanup,16,IMG0000190.jpg,shoulder,0.0,271949,242516,3677614,2443441,hand-labeled
+GrabCut,after_cleanup,16,IMG0000190.jpg,shoulder,0.0,273477,240988,3672200,2448855,hand-labeled
+GrabCut,before_cleanup,17,IMG0002304.jpg,shoulder,0.0,564431,87539,3782434,2201116,hand-labeled
+GrabCut,after_cleanup,17,IMG0002304.jpg,shoulder,0.0,564731,87239,3781380,2202170,hand-labeled
+GrabCut,before_cleanup,18,IMG0002324.jpg,shoulder,0.0,380112,480166,3765042,2010200,hand-labeled
+GrabCut,after_cleanup,18,IMG0002324.jpg,shoulder,0.0,387493,472785,3754095,2021147,hand-labeled
+GrabCut,before_cleanup,19,IMG0002385.jpg,shoulder,0.0,8949,12903,86922,60568,hand-labeled
+GrabCut,after_cleanup,19,IMG0002385.jpg,shoulder,0.0,8994,12858,86877,60613,hand-labeled

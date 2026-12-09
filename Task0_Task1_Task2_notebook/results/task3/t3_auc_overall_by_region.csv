@@ -19,13 +19,13 @@ Adaptive Gaussian,hand,5,0.571499178121361,hand-labeled
 Adaptive Gaussian,hip,4,0.49650138079442874,hand-labeled
 Adaptive Gaussian,leg,7,0.5217615280858516,hand-labeled
 Adaptive Gaussian,shoulder,4,0.47751907148317185,hand-labeled
-Intensity GMM,overall,20,0.8579804776920855,hand-labeled
-Intensity GMM,hand,5,0.9313106756619319,hand-labeled
-Intensity GMM,hip,4,0.8228305909126513,hand-labeled
-Intensity GMM,leg,7,0.9105154478572535,hand-labeled
-Intensity GMM,shoulder,4,0.6653787955958771,hand-labeled
-GrabCut,overall,20,0.8801736550334168,hand-labeled
-GrabCut,hand,5,0.9665190996212236,hand-labeled
-GrabCut,hip,4,0.8546808632220642,hand-labeled
-GrabCut,leg,7,0.935192533657783,hand-labeled
-GrabCut,shoulder,4,0.6748444891966858,hand-labeled
+Intensity GMM,overall,20,0.8579845708458288,hand-labeled
+Intensity GMM,hand,5,0.9313033629483342,hand-labeled
+Intensity GMM,hip,4,0.8228313847658595,hand-labeled
+Intensity GMM,leg,7,0.9105149580570551,hand-labeled
+Intensity GMM,shoulder,4,0.6653846007842253,hand-labeled
+GrabCut,overall,20,0.8801632984269119,hand-labeled
+GrabCut,hand,5,0.9665190367712785,hand-labeled
+GrabCut,hip,4,0.8546444870870121,hand-labeled
+GrabCut,leg,7,0.9351925420321451,hand-labeled
+GrabCut,shoulder,4,0.6748445840030961,hand-labeled
