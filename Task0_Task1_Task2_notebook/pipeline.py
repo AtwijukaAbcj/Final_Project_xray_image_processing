@@ -5,7 +5,7 @@ Usage:
     python pipeline.py path/to/xray.jpg --out my_figure.png
 
 Saves one figure with four panels:
-    1. original   2. enhanced   3. bone mask overlay   4. detected fractures and hardware
+    1. original   2. enhanced   3. bone mask overlay       4. fracture candidates and hardware classification
 
 
 """
@@ -37,7 +37,11 @@ CANNY_MEDIAN_RATIO = 0.33
 RIDGE_SIGMAS = (1.0, 2.0, 3.0, 5.0)
 FRANGI_WEIGHT = 0.8
 FUSION_WEIGHTS = {'ridge': 0.3, 'canny': 0.1, 'keypoint': 0.6}
-FRACTURE_THRESHOLD = 0.01391941391941392   # Youden threshold from the tuning images
+# Use the notebook's SURF cutoff when available; retain the existing SIFT fallback cutoff.
+FRACTURE_THRESHOLDS = {
+    'SURF': 0.015873015873015872,
+    'SIFT': 0.01391941391941392,
+}
 MAX_KEYPOINTS = 1200
 BOXES_TO_SHOW = 5
 CANDIDATE_MIN_AREA_FRACTION = 0.0002   # ignore regions smaller than 0.02% of the image
@@ -150,11 +154,18 @@ def gaussian_keypoint_map(shape, points):
     return normalized_map(score)
 
 
-def sift_map(img):
-    keypoints = cv2.SIFT_create().detect(img, None)
+def keypoint_map(img):
+    try:
+        detector = cv2.xfeatures2d.SURF_create(hessianThreshold=400)
+        detector_name = 'SURF'
+    except (AttributeError, cv2.error):
+        detector = cv2.SIFT_create()
+        detector_name = 'SIFT'
+
+    keypoints = detector.detect(img, None)
     keypoints = sorted(keypoints, key=lambda k: k.response, reverse=True)[:MAX_KEYPOINTS]
     points = [(float(k.pt[0]), float(k.pt[1]), max(float(k.response), 1e-6)) for k in keypoints]
-    return gaussian_keypoint_map(img.shape, points)
+    return gaussian_keypoint_map(img.shape, points), detector_name
 
 
 def canny_map(img, bone):
@@ -181,18 +192,20 @@ def fracture_score(enhanced, bone):
     edges = canny_map(enhanced, bone)
     ridge[~bone] = 0
     edges[~bone] = 0
-    keypoints = sift_map(enhanced) * bone
-    return normalized_map(FUSION_WEIGHTS['ridge'] * ridge + FUSION_WEIGHTS['canny'] * edges
-                          + FUSION_WEIGHTS['keypoint'] * keypoints)
+    keypoints, detector_name = keypoint_map(enhanced)
+    keypoints *= bone
+    score = normalized_map(FUSION_WEIGHTS['ridge'] * ridge + FUSION_WEIGHTS['canny'] * edges
+                           + FUSION_WEIGHTS['keypoint'] * keypoints)
+    return score, detector_name
 
 
-def candidate_regions(score, bone):
+def candidate_regions(score, bone, threshold):
     """Boxes around connected regions above the threshold, highest average score first.
 
     Very small regions (specks) and very large ones (a whole limb merged into one blob)
     are left out, because neither is a useful fracture candidate.
     """
-    binary = ((score >= FRACTURE_THRESHOLD) & bone).astype(np.uint8)
+    binary = ((score >= threshold) & bone).astype(np.uint8)
     binary = cv2.morphologyEx(binary, cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8))
     binary &= bone.astype(np.uint8)
     _, labels, stats, _ = cv2.connectedComponentsWithStats(binary, connectivity=8)
@@ -253,7 +266,7 @@ def hardware_score_of(enhanced):
 
 
 # ---------------- Figure ----------------
-def make_figure(original, enhanced, bone, fracture_boxes, hardware_score, title, out_path):
+def make_figure(original, enhanced, bone, fracture_boxes, hardware_score, detector_name, title, out_path):
     has_hardware = hardware_score >= HARDWARE_THRESHOLD
     fig, axes = plt.subplots(1, 4, figsize=(24, 7.5))
 
@@ -274,12 +287,14 @@ def make_figure(original, enhanced, bone, fracture_boxes, hardware_score, title,
                                         fill=False, edgecolor='yellow', linewidth=2))
         axes[3].text(x1, max(y1 - 6, 0), 'fracture candidate ' + str(number), color='yellow', fontsize=9,
                      bbox=dict(facecolor='black', alpha=0.6, pad=1))
-    axes[3].set_title('4. Detected fractures and hardware')
+    axes[3].set_title('4. Fracture candidates and hardware classification')
 
     if has_hardware:
-        verdict = 'Hardware: LIKELY in this image'
+        verdict = 'Keypoint detector: ' + detector_name
+        verdict += '\nHardware: LIKELY in this image'
     else:
-        verdict = 'Hardware: not detected'
+        verdict = 'Keypoint detector: ' + detector_name
+        verdict += '\nHardware: not detected'
     verdict += '\nscore ' + format(hardware_score, '.3f') + ' vs cutoff ' + format(HARDWARE_THRESHOLD, '.3f')
     axes[3].text(0.02, 0.02, verdict, transform=axes[3].transAxes, color='white', fontsize=11, va='bottom',
                  bbox=dict(facecolor='black', alpha=0.7, pad=4))
@@ -306,15 +321,17 @@ def run(image_path, out_path):
     print('2/4 Segmenting bone...', flush=True)
     bone = segment_bone(enhanced)
     print('3/4 Finding fracture candidates...', flush=True)
-    score = fracture_score(enhanced, bone)
-    regions = candidate_regions(score, bone)
+    score, detector_name = fracture_score(enhanced, bone)
+    threshold = FRACTURE_THRESHOLDS[detector_name]
+    regions = candidate_regions(score, bone, threshold)
     print('4/4 Checking for hardware...', flush=True)
     hardware_score = hardware_score_of(enhanced)
 
     make_figure(original, enhanced, bone, regions[:BOXES_TO_SHOW], hardware_score,
-                Path(image_path).name, out_path)
+                detector_name, Path(image_path).name, out_path)
     print('Bone covers', format(bone.mean(), '.1%'), 'of the image;', len(regions), 'candidate regions found;',
           'hardware score', format(hardware_score, '.2f'))
+    print('Keypoint detector:', detector_name, 'threshold:', format(threshold, '.6f'))
     print('Saved:', out_path, '(' + format(time.time() - start, '.0f') + ' s)')
 
 

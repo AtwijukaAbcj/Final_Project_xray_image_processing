@@ -2,9 +2,11 @@
   "seed": 42,
   "tuning_images": 10,
   "evaluation_images": 20,
-  "surf_available": false,
-  "bone_mask_mode": "hand_labeled",
-  "keypoint_detector": "SIFT",
+  "surf_available": true,
+  "bone_mask_mode": "task3_grabcut_predicted",
+  "evaluation_roi": "hand_labeled_bone_masks",
+  "bone_mask_method": "GrabCut",
+  "keypoint_detector": "SURF",
   "roc_bins": 4096,
   "bootstrap_iterations": 1000,
   "weights": {
@@ -12,12 +14,12 @@
     "canny_weight": 0.1,
     "keypoint_weight": 0.6
   },
-  "overall_auc": 0.5958223452406309,
+  "overall_auc": 0.6070000981213428,
   "bootstrap_ci_95": [
-    0.5144712275886193,
-    0.6869112899641775
+    0.5288807301164838,
+    0.6783162589641601
   ],
-  "youden_threshold": 0.01391941391941392,
-  "youden_tpr": 0.7253575920539853,
-  "youden_fpr": 0.5706442084185529
+  "youden_threshold": 0.005860805860805861,
+  "youden_tpr": 0.7155973529799244,
+  "youden_fpr": 0.5438299547615618
 }

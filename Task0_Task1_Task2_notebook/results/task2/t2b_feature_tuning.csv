@@ -1,9 +1,9 @@
 feature,setting,sigma,median_ratio,tuning_auc,sigmas,frangi_weight
-canny,"sigma=0.8, median_ratio=0.33",0.8,0.33,0.49671314033821173,,
-canny,"sigma=1.0, median_ratio=0.25",1.0,0.25,0.49679136269445834,,
-canny,"sigma=1.0, median_ratio=0.33",1.0,0.33,0.4967918509536795,,
-canny,"sigma=1.0, median_ratio=0.45",1.0,0.45,0.4967931204276544,,
-canny,"sigma=1.2, median_ratio=0.33",1.2,0.33,0.49722996790471674,,
-ridge,"sigmas=(1.0, 2.0, 3.0), frangi_weight=0.6",,,0.5561083120458887,"(1.0, 2.0, 3.0)",0.6
-ridge,"sigmas=(1.0, 2.0, 3.0, 5.0), frangi_weight=0.6",,,0.5559982094691173,"(1.0, 2.0, 3.0, 5.0)",0.6
-ridge,"sigmas=(1.0, 2.0, 3.0, 5.0), frangi_weight=0.8",,,0.5562453686671337,"(1.0, 2.0, 3.0, 5.0)",0.8
+canny,"sigma=0.8, median_ratio=0.33",0.8,0.33,0.5076764337942062,,
+canny,"sigma=1.0, median_ratio=0.25",1.0,0.25,0.5067716309547213,,
+canny,"sigma=1.0, median_ratio=0.33",1.0,0.33,0.5067721192139424,,
+canny,"sigma=1.0, median_ratio=0.45",1.0,0.45,0.5067717980036242,,
+canny,"sigma=1.2, median_ratio=0.33",1.2,0.33,0.5060495584057249,,
+ridge,"sigmas=(1.0, 2.0, 3.0), frangi_weight=0.6",,,0.557688806911269,"(1.0, 2.0, 3.0)",0.6
+ridge,"sigmas=(1.0, 2.0, 3.0, 5.0), frangi_weight=0.6",,,0.5602447097070987,"(1.0, 2.0, 3.0, 5.0)",0.6
+ridge,"sigmas=(1.0, 2.0, 3.0, 5.0), frangi_weight=0.8",,,0.5595518185542542,"(1.0, 2.0, 3.0, 5.0)",0.8
